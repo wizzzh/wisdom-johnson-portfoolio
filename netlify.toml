@@ -1,0 +1,3 @@
+[build]
+  # Static site with no build step: index.html lives at the repo root.
+  publish = "."
